@@ -1,0 +1,197 @@
+body{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    
+}
+nav{
+    background-color: rgb(28, 30, 117);
+    padding: 20px;
+}
+a{
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    text-decoration: none;
+}
+
+.snowman{
+    font-size: 80px;
+    animation: float 4s linear infinite;
+}
+@keyframes float{
+
+    0%, 100%{transform: translateY(0);}
+    50%{transform: translateY(-14px);}
+}
+.flower{
+    background-color: aqua;
+    color: black;
+    font-size: 24px;
+}
+
+.hr{
+    width: 140px;
+}
+.card:hover{
+    background-color: white;
+    transform: scale(1.1);
+}
+.btn{
+    border-radius: 25px;
+    background-color: brown;
+    padding: 12px 24px;
+    margin-top: 50px;
+    margin-bottom: 500px;
+    
+    
+}
+.dark{
+    color: skyblue;
+}
+.dark2{
+     color: skyblue;
+     font-size: 40px;
+}
+.index{
+    background-color: aliceblue;
+}
+
+.html{
+    color: black;
+}
+.hapy{
+    color: black;
+}
+.name{
+    color: black;
+}
+.love{
+    color: black;
+}
+.happy4{
+    color: black;
+}
+.facts{
+    display: grid;
+    grid-template-columns:repeat(4,1fr);
+    gap  : 20px;
+    padding: 30px 30px;
+}
+.box{
+    background-color: white;
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.card{
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 30px 22px;
+}
+.box .card{
+    background-color: aliceblue;
+    border: 1px solid #bcdcff;
+    border-radius : 18px;
+    box-shadow: 0 8px 20px rgb(2, 2, 102);
+}
+div{
+    display: block;
+    unicode-bidi:isolate
+}
+
+.happy7{
+    background-color: #15202c;
+}
+
+.tree{
+    font-size: 80px;
+}
+.small{
+    color: skyblue;
+    font-size: 40px;
+}
+.years{
+    color: skyblue;
+     font-size: 40px;
+}
+.hero-text{
+    color: white;
+    padding-bottom: 20px;
+}
+.section{
+    padding: 20px;
+}
+
+
+.big, .wish, .amanor {
+    color: rgb(0, 0, 0);
+}
+.hero{
+    background-color: rgb(1, 1, 75);
+}
+.hr{
+    color: rgb(0, 0, 0);
+}
+
+header{
+    padding: 90px 40px;
+}
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.box, .card {
+    background: white;
+    border: 1px solid #bcdcff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(25, 55, 109, 0.12);
+    transition: transform 0.3s;
+}
+
+.box {
+    padding: 24px 16px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.section-ice{
+    background-color: skyblue;
+}
+.width{
+    width: 500px;
+}
+
+/* .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.polaroid {
+    position: relative;
+    padding: 12px 12px 16px;
+    background: white;
+    color: #222;
+    transform: rotate(-2deg);
+    transition: transform 0.3s;
+}
+
+.polaroid {
+    box-shadow: 0 12px 30px rgba(25, 55, 109, 0.25);
+} */
+
